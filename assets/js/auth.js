@@ -7,10 +7,10 @@
 //   2. 아래 PASSWORD_HASH 값을 새 해시로 교체
 //   3. git push
 //
-// 기본 비밀번호: 호흡기
+// 기본 비밀번호: 0607
 
 (function () {
-  const PASSWORD_HASH = '97c7b1c180cbdd4a7b48119f56cb9f33d201b032ea86dd779afa0356225fdaa6';
+  const PASSWORD_HASH = 'b9ef9176f8e4ea146bf0b3ee9258b274a67dd21a3cea7d22b9de41841f0c3eed';
   const STORAGE_KEY = 'cnuhpulmo_auth';
   const STORAGE_VALUE = PASSWORD_HASH; // 같은 비번 사용중에만 인증 유지
 
